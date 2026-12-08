@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Portfolio | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About Kay</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Kay's portfolio</p>
+        <h1>Hello, I am Kay</h1>
+        <p>I love drawing🎨,enjoy creating✨ websites and learing how to solve real problems.</p>
+        <a class="button" href="about.html">ExPAND my ⚖️💼professional career⚖️💼 and 💻✍️computer litteracy skills💻✍️ </a>
+      </div>
+      <aside class="card">
+        <h2>Help Me</h2>
+        <p>⌨️Grow my coding skills⌨️.</p>
+      </aside>
+    </section>
+  </main>
+  <footer><p>Kay's Portfolio</p></footer>
+</body>
+</html>
+<label for="fontSlider">Text size: <output id="fontValue">20</output> px</label>
+<input type="range" id="fontSlider" min="16" max="32" value="20">
+<p id="previewText" style="font-size:20px">Watch my text grow!</p>
+
+const slider = document.querySelector('#fontSlider');
+const preview = document.querySelector('#previewText');
+const fontValue = document.querySelector('#fontValue');
+if (slider && preview && fontValue) {
+  slider.addEventListener('input', () => {
+    preview.style.fontSize = slider.value + 'px';
+    fontValue.textContent = slider.value;
+  });
+}
+<section class="card" aria-label="🏛️Career Goal⚖ carousel">
+  <h2>🏛️Career Goal⚖</h2>
+  <p id="carouselText" aria-live="polite">Loading...</p>
+  <p id="carouselCount"></p>
+  <button type="button" class="button" id="previousSlide">Previous</button>
+  <button type="button" class="button" id="nextSlide">Next</button>
+</section>
+
+
+
